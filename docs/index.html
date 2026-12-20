@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="Download XLHack, a Geometry Dash mod menu by InvertedZoinkVN.">
+<title>XLHack — Download</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#111521;--line:#252d40;--text:#f4f6ff;--muted:#9ba6bd;--cyan:#62e6e0;--violet:#9b83ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#25204a 0,transparent 55%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.08em}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#080b13;font-weight:950}
+nav{display:flex;gap:25px;color:var(--muted);font-size:14px}nav a:hover{color:var(--text)}
+.hero{text-align:center;padding:100px 0 76px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid #62e6e044;border-radius:99px;color:var(--cyan);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(54px,10vw,94px);line-height:1.02;letter-spacing:-.075em;margin:24px 0 18px}.gradient{background:linear-gradient(100deg,#fff 15%,var(--cyan) 52%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:610px;margin:0 auto;color:var(--muted);font-size:18px}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:32px 0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:12px;font-weight:800;border:1px solid var(--line);transition:.18s}.btn.primary{background:linear-gradient(110deg,var(--cyan),#a3a0ff);color:#080b13;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.hint{color:#77839b;font-size:12px}
+.release{width:min(560px,100%);margin:42px auto 0;padding:18px 20px;background:#111521cc;border:1px solid var(--line);border-radius:16px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.release strong{display:block}.release span{color:var(--muted);font-size:13px}.status{font-size:11px!important;color:var(--cyan)!important;border:1px solid #62e6e044;padding:4px 8px;border-radius:99px;white-space:nowrap}
+section{padding:55px 0}.section-title{text-align:center;font-size:30px;letter-spacing:-.04em;margin:0 0 10px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:570px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{padding:23px;background:linear-gradient(160deg,#151b2a,#10141e);border:1px solid var(--line);border-radius:17px}.tile .ico{font-size:23px}.tile h3{margin:12px 0 5px;font-size:17px}.tile p{margin:0;color:var(--muted);font-size:14px}
+.steps{max-width:720px;margin:auto;display:grid;gap:12px}.step{display:flex;gap:16px;padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.num{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:#9b83ff20;color:#b5a5ff;display:grid;place-items:center;font-weight:850}.step p{margin:2px 0 0;color:var(--muted);font-size:14px}
+footer{margin-top:50px;border-top:1px solid #ffffff12;padding:25px 0;color:#77839b;font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){.hero{padding:76px 0 55px}.grid{grid-template-columns:1fr}.release{align-items:flex-start;flex-direction:column}nav{gap:13px;font-size:12px}.wrap{width:min(100% - 28px,1080px)}}
+</style>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="#"><span class="mark">X</span><span>XLHACK</span></a>
+<nav><a href="#features">Features</a><a href="#install">Install</a><a href="https://github.com/zinkzonk-idk/XLHack">GitHub ↗</a></nav></header>
+<main>
+<section class="hero wrap"><span class="eyebrow">◆ Geometry Dash mod menu</span>
+<h1><span class="gradient">Play beyond</span><br>the limits.</h1>
+<p class="lead">A compact, customizable mod menu for Geometry Dash. Built by InvertedZoinkVN.</p>
+<div class="actions"><a class="btn primary" id="download" href="https://github.com/zinkzonk-idk/XLHack/releases">↓ View downloads</a>
+<a class="btn" href="https://github.com/zinkzonk-idk/XLHack">⌘ Source code</a></div>
+<p class="hint" id="download-hint">Checking the latest release…</p>
+<div class="release"><div><strong id="version">Latest release</strong><span id="release-date">Release information loads from GitHub</span></div><span class="status" id="release-status">LOADING</span></div></section>
+<section id="features" class="wrap"><h2 class="section-title">Made for your playstyle</h2>
+<p class="section-sub">A focused home for XLHack tools, settings and customization.</p>
+<div class="grid">
+<article class="tile"><div class="ico">◈</div><h3>Compact interface</h3><p>A clean menu with quick navigation between feature categories.</p></article>
+<article class="tile"><div class="ico">⚙</div><h3>Customizable</h3><p>Designed to make settings easy to find and configure.</p></article>
+<article class="tile"><div class="ico">✦</div><h3>Growing project</h3><p>Follow development and check release notes as XLHack evolves.</p></article>
+</div></section>
+<section id="install" class="wrap"><h2 class="section-title">Get started</h2>
+<p class="section-sub">The download button will point to the latest published XLHack release.</p>
+<div class="steps">
+<div class="step"><span class="num">1</span><div><strong>Download</strong><p>Get the .geode package from the latest GitHub release when one is available.</p></div></div>
+<div class="step"><span class="num">2</span><div><strong>Install Geode</strong><p>Make sure Geode is installed for your Geometry Dash version and platform.</p></div></div>
+<div class="step"><span class="num">3</span><div><strong>Install XLHack</strong><p>Open the downloaded package with Geode and follow its installation prompts.</p></div></div>
+</div></section></main>
+<footer class="wrap"><span>© <span id="year"></span> XLHack · InvertedZoinkVN</span><span>Not affiliated with RobTop Games.</span></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+fetch('https://api.github.com/repos/zinkzonk-idk/XLHack/releases/latest')
+.then(r=>{if(!r.ok)throw Error('No release yet');return r.json()})
+.then(release=>{
+ document.getElementById('version').textContent=release.name||release.tag_name;
+ document.getElementById('release-date').textContent='Published '+new Date(release.published_at).toLocaleDateString();
+ document.getElementById('release-status').textContent='AVAILABLE';
+ const asset=release.assets.find(a=>a.name.endsWith('.geode'));
+ const button=document.getElementById('download');
+ button.href=asset?asset.browser_download_url:release.html_url;
+ button.textContent=asset?'↓ Download '+release.tag_name:'↓ View release';
+ document.getElementById('download-hint').textContent=asset?asset.name:'Open the release page to view available files.';
+}).catch(()=>{
+ document.getElementById('version').textContent='No release published yet';
+ document.getElementById('release-date').textContent='The first download will appear here after launch.';
+ document.getElementById('release-status').textContent='COMING SOON';
+ document.getElementById('download-hint').textContent='XLHack is currently in development.';
+});
+</script></body></html>
